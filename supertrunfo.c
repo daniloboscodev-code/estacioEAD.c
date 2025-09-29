@@ -1,6 +1,7 @@
 #include <stdio.h>
+#include <string.h>
 int main(){
-    char estado; //declarar estado de "a-z"
+    char estado[]="PR"; //declarar estado de "a-z"
     char cod_carta;//código da carta A01
     char cidade;//nome da cidade ex= São paulo 
     unsigned long int populacao; //Polulação 12 milhoes 
@@ -11,7 +12,6 @@ int main(){
     double pib_per_capita;// Derivado       
     double super_poder;// derivado
 
-    estado='P';
-    printf("Estado %s \n",estado);
+    printf("Estado %s\n",estado);
 
 }
